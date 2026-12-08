@@ -1,0 +1,20 @@
+---
+title: "AD688 Course Portfolio"
+subtitle: "Big Data and Cloud Analytics for Business · Boston University"
+---
+
+I used Apache Spark to analyze job postings, standardize salary data, and test how well job attributes predict pay.
+
+## Module 2 · Spark SQL and DataFrames
+
+I loaded job postings into Spark and joined them with geographic data. I standardized hourly and annual salary ranges before comparing pay across occupations and metropolitan areas. I also used Spark SQL to examine which companies posted the most remote jobs in California and how the state's job postings changed month by month.
+
+## Module 3 · Data Warehousing and Distributed Cloud Computing
+
+I built a Spark workflow to prepare job postings for salary analysis. I standardized pay periods, cleaned education and work-type categories, and flagged invalid salary ranges. I compared pay across occupations, education levels, and remote work arrangements. I also ran sensitivity checks to see how missing salary values and cleaning choices affected the comparisons.
+
+## Module 5 · Machine Learning at Scale with Spark
+
+I compared generalized linear, polynomial, and random forest regression using a held-out set of 169 job postings. Random forest had the lowest test error, with an RMSE of $55,648.
+
+[Read the Module 5 project and compare all three models](module-5.qmd)

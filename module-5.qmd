@@ -1,0 +1,25 @@
+---
+title: "Predicting Salaries from Job Postings with Spark"
+description: "Boston University · AD688 Module 5"
+author: "Kuan Rong Yang"
+---
+
+How well can job posting information predict annual pay? I used PySpark on AWS EC2 to compare three regression models on job postings with usable U.S. dollar salary data.
+
+## Data and approach
+
+I used normalized annual salaries as the target and filtered out invalid salary values and suspect hourly conversions. I built the features in Spark and evaluated each model on the same held-out set of 169 job postings.
+
+## Model results
+
+| Model | Test RMSE | Test MAE |
+|:--|--:|--:|
+| Generalized linear regression | $61,683 | $47,168 |
+| Polynomial regression | $62,145 | $47,770 |
+| **Random forest regression** | **$55,648** | **$44,024** |
+
+Random forest had the lowest test error. Its RMSE was about 9.8% lower than the generalized linear model, and its test R² was 0.527.
+
+## What the results mean
+
+The random forest captured some of the variation in posted salaries, but its average absolute error was still about $44,000. The test set covered a filtered subset of job postings, so the results may differ for other roles or for postings that do not disclose pay.

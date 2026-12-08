@@ -8,6 +8,8 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
+      - href: module-5.qmd
+        text: Module 5
 
 format:
   html:

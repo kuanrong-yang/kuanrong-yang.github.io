@@ -1,0 +1,124 @@
+:root {
+  --portfolio-ink: #14263b;
+  --portfolio-muted: #43576d;
+  --portfolio-accent: #146558;
+  --portfolio-line: #dce5e9;
+}
+
+body {
+  color: var(--portfolio-ink);
+  background-color: #f8fafb;
+  font-family: "Aptos", "Segoe UI", system-ui, sans-serif;
+}
+
+#quarto-header .navbar {
+  background: #112337;
+  --bs-navbar-color: #e0e9ed;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: #fff;
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+}
+
+main.content h1,
+main.content h2,
+main.content h3 {
+  letter-spacing: -0.025em;
+}
+
+main.content a:not(.portfolio-button):not(.anchorjs-link) {
+  color: var(--portfolio-accent);
+  text-underline-offset: 0.18em;
+}
+
+.portfolio-hero {
+  padding: clamp(1.6rem, 5vw, 4rem);
+  margin: 0.5rem 0 2.6rem;
+  border-radius: 22px;
+  color: #f5fbfc;
+  background: radial-gradient(ellipse at 92% 5%, #235d62, transparent 64%), #14263b;
+}
+
+.portfolio-hero .hero-eyebrow {
+  color: #b9e6de;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+}
+
+.portfolio-hero .hero-title {
+  max-width: 16ch;
+  margin: 0.75rem 0 1rem;
+  color: inherit;
+  font-size: clamp(2.15rem, 5vw, 3.8rem);
+  line-height: 1.08;
+}
+
+.portfolio-hero p {
+  max-width: 55ch;
+  color: #e0edf0;
+}
+
+.portfolio-button {
+  display: inline-block;
+  padding: 0.62rem 1rem;
+  margin: 0.25rem 0.35rem 0.25rem 0;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--portfolio-accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.portfolio-button:hover,
+.portfolio-button:focus-visible {
+  filter: brightness(1.12);
+  color: #fff;
+}
+
+.portfolio-hero .portfolio-button {
+  background: #b9e6de;
+  color: #14263b;
+}
+
+.portfolio-hero .portfolio-button-secondary {
+  border-color: #9cb5bc;
+  background: transparent;
+  color: #fff;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.3rem;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 14px;
+  background: #fff;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.project-card p {
+  color: var(--portfolio-muted);
+}
+
+.project-card p:last-child {
+  margin-top: auto;
+  margin-bottom: 0;
+  font-weight: 700;
+}

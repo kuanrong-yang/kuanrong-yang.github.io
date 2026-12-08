@@ -1,21 +1,46 @@
 ---
 title: "Kuan Rong Yang"
+pagetitle: "Kuan Rong Yang | Analytics Portfolio"
+title-block-style: none
+toc: false
 ---
 
-## kuanrong-yang.github.io
+::: {.portfolio-hero}
+::: {.hero-eyebrow}
+Kuan Rong Yang · Boston University
+:::
 
-This is my public portfolio.
+# Business analytics for better decisions. {.hero-title}
 
+I combine purchasing experience with business analytics. My projects explore how data can clarify decisions about work, pay, and operations.
 
+[Explore my projects](ad688.qmd){.portfolio-button} [About me](about.qmd){.portfolio-button .portfolio-button-secondary}
+:::
 
-```{python}
-import pandas as pd
+## Selected projects
 
-data = {
-    "Course": ["AD688", "Business Analytics"],
-    "Platform": ["AWS EC2", "Quarto"]
-}
+::: {.project-grid}
+::: {.project-card}
+### Spark SQL and DataFrames
 
-df = pd.DataFrame(data)
-df
-```
+Analyzed job postings, remote work, and salary patterns across occupations and metro areas.
+
+[Explore Module 2](ad688.qmd#module-2)
+:::
+
+::: {.project-card}
+### Data Warehousing and Cloud Computing
+
+Standardized salary records and compared pay across occupations, education levels, and work arrangements.
+
+[Explore Module 3](ad688.qmd#module-3)
+:::
+
+::: {.project-card}
+### Salary Prediction with Spark
+
+Compared three regression models on held-out job postings and measured how far their predictions were from actual salaries.
+
+[Explore Module 5](module-5.qmd)
+:::
+:::

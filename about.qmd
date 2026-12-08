@@ -1,5 +1,10 @@
 ---
-title: "About"
+title: "About me"
+toc: false
 ---
 
-About this site
+I’m Kuan Rong Yang. I study Applied Business Analytics at Boston University and have experience in purchasing, inventory monitoring, and supplier coordination.
+
+My coursework has taken me from preparing and querying data with Spark SQL to evaluating machine learning models with PySpark on AWS EC2. I’m interested in using analytics to answer practical questions about operations and the labor market.
+
+[Explore my AD688 projects](ad688.qmd){.portfolio-button}

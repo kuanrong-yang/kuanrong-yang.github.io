@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "ad688.html",
+    "href": "ad688.html",
+    "title": "AD688 Course Portfolio",
+    "section": "",
+    "text": "I used Apache Spark to analyze job postings, standardize salary data, and test how well job attributes predict pay."
+  },
+  {
+    "objectID": "ad688.html#module-2",
+    "href": "ad688.html#module-2",
+    "title": "AD688 Course Portfolio",
+    "section": "Module 2 · Spark SQL and DataFrames",
+    "text": "Module 2 · Spark SQL and DataFrames\nI loaded job postings into Spark and joined them with geographic data. I standardized hourly and annual salary ranges before comparing pay across occupations and metropolitan areas. I also used Spark SQL to examine which companies posted the most remote jobs in California and how the state’s job postings changed month by month."
+  },
+  {
+    "objectID": "ad688.html#module-3",
+    "href": "ad688.html#module-3",
+    "title": "AD688 Course Portfolio",
+    "section": "Module 3 · Data Warehousing and Distributed Cloud Computing",
+    "text": "Module 3 · Data Warehousing and Distributed Cloud Computing\nI built a Spark workflow to prepare job postings for salary analysis. I standardized pay periods, cleaned education and work-type categories, and flagged invalid salary ranges. I compared pay across occupations, education levels, and remote work arrangements. I also ran sensitivity checks to see how missing salary values and cleaning choices affected the comparisons."
+  },
+  {
+    "objectID": "ad688.html#module-5",
+    "href": "ad688.html#module-5",
+    "title": "AD688 Course Portfolio",
+    "section": "Module 5 · Machine Learning at Scale with Spark",
+    "text": "Module 5 · Machine Learning at Scale with Spark\nI compared generalized linear, polynomial, and random forest regression using a held-out set of 169 job postings. Random forest had the lowest test error, with an RMSE of $55,648.\nRead the Module 5 project and compare all three models"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About me",
+    "section": "",
+    "text": "I’m Kuan Rong Yang. I study Applied Business Analytics at Boston University and have experience in purchasing, inventory monitoring, and supplier coordination.\nMy coursework has taken me from preparing and querying data with Spark SQL to evaluating machine learning models with PySpark on AWS EC2. I’m interested in using analytics to answer practical questions about operations and the labor market.\nExplore my AD688 projects"
+  },
+  {
     "objectID": "module-5.html",
     "href": "module-5.html",
     "title": "Predicting Salaries from Job Postings with Spark",
@@ -28,52 +63,10 @@
     "text": "What the results mean\nThe random forest captured some of the variation in posted salaries, but its average absolute error was still about $44,000. The test set covered a filtered subset of job postings, so the results may differ for other roles or for postings that do not disclose pay."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "ad688.html",
-    "href": "ad688.html",
-    "title": "AD688 Course Portfolio",
-    "section": "",
-    "text": "I used Apache Spark to analyze job postings, standardize salary data, and test how well job attributes predict pay."
-  },
-  {
-    "objectID": "ad688.html#module-2-spark-sql-and-dataframes",
-    "href": "ad688.html#module-2-spark-sql-and-dataframes",
-    "title": "AD688 Course Portfolio",
-    "section": "Module 2 · Spark SQL and DataFrames",
-    "text": "Module 2 · Spark SQL and DataFrames\nI loaded job postings into Spark and joined them with geographic data. I standardized hourly and annual salary ranges before comparing pay across occupations and metropolitan areas. I also used Spark SQL to examine which companies posted the most remote jobs in California and how the state’s job postings changed month by month."
-  },
-  {
-    "objectID": "ad688.html#module-3-data-warehousing-and-distributed-cloud-computing",
-    "href": "ad688.html#module-3-data-warehousing-and-distributed-cloud-computing",
-    "title": "AD688 Course Portfolio",
-    "section": "Module 3 · Data Warehousing and Distributed Cloud Computing",
-    "text": "Module 3 · Data Warehousing and Distributed Cloud Computing\nI built a Spark workflow to prepare job postings for salary analysis. I standardized pay periods, cleaned education and work-type categories, and flagged invalid salary ranges. I compared pay across occupations, education levels, and remote work arrangements. I also ran sensitivity checks to see how missing salary values and cleaning choices affected the comparisons."
-  },
-  {
-    "objectID": "ad688.html#module-5-machine-learning-at-scale-with-spark",
-    "href": "ad688.html#module-5-machine-learning-at-scale-with-spark",
-    "title": "AD688 Course Portfolio",
-    "section": "Module 5 · Machine Learning at Scale with Spark",
-    "text": "Module 5 · Machine Learning at Scale with Spark\nI compared generalized linear, polynomial, and random forest regression using a held-out set of 169 job postings. Random forest had the lowest test error, with an RMSE of $55,648.\nRead the Module 5 project and compare all three models"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
+    "objectID": "index.html#selected-projects",
+    "href": "index.html#selected-projects",
     "title": "Kuan Rong Yang",
-    "section": "",
-    "text": "This is my public portfolio.\n\nimport pandas as pd\n\ndata = {\n    \"Course\": [\"AD688\", \"Business Analytics\"],\n    \"Platform\": [\"AWS EC2\", \"Quarto\"]\n}\n\ndf = pd.DataFrame(data)\ndf\n\n\n\n\n\n\n\n\nCourse\nPlatform\n\n\n\n\n0\nAD688\nAWS EC2\n\n\n1\nBusiness Analytics\nQuarto"
-  },
-  {
-    "objectID": "index.html#kuanrong-yang.github.io",
-    "href": "index.html#kuanrong-yang.github.io",
-    "title": "Kuan Rong Yang",
-    "section": "",
-    "text": "This is my public portfolio.\n\nimport pandas as pd\n\ndata = {\n    \"Course\": [\"AD688\", \"Business Analytics\"],\n    \"Platform\": [\"AWS EC2\", \"Quarto\"]\n}\n\ndf = pd.DataFrame(data)\ndf\n\n\n\n\n\n\n\n\nCourse\nPlatform\n\n\n\n\n0\nAD688\nAWS EC2\n\n\n1\nBusiness Analytics\nQuarto"
+    "section": "Selected projects",
+    "text": "Selected projects\n\n\nSpark SQL and DataFrames\nAnalyzed job postings, remote work, and salary patterns across occupations and metro areas.\nExplore Module 2\n\n\nData Warehousing and Cloud Computing\nStandardized salary records and compared pay across occupations, education levels, and work arrangements.\nExplore Module 3\n\n\nSalary Prediction with Spark\nCompared three regression models on held-out job postings and measured how far their predictions were from actual salaries.\nExplore Module 5"
   }
 ]

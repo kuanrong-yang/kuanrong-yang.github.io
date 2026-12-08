@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Kuan Rong Yang",
@@ -19,5 +12,40 @@
     "title": "Kuan Rong Yang",
     "section": "",
     "text": "This is my public portfolio.\n\nimport pandas as pd\n\ndata = {\n    \"Course\": [\"AD688\", \"Business Analytics\"],\n    \"Platform\": [\"AWS EC2\", \"Quarto\"]\n}\n\ndf = pd.DataFrame(data)\ndf\n\n\n\n\n\n\n\n\nCourse\nPlatform\n\n\n\n\n0\nAD688\nAWS EC2\n\n\n1\nBusiness Analytics\nQuarto"
+  },
+  {
+    "objectID": "module-5.html",
+    "href": "module-5.html",
+    "title": "Predicting Salaries from Job Postings with Spark",
+    "section": "",
+    "text": "How well can job posting information predict annual pay? I used PySpark on AWS EC2 to compare three regression models on job postings with usable U.S. dollar salary data."
+  },
+  {
+    "objectID": "module-5.html#data-and-approach",
+    "href": "module-5.html#data-and-approach",
+    "title": "Predicting Salaries from Job Postings with Spark",
+    "section": "Data and approach",
+    "text": "Data and approach\nI used normalized annual salaries as the target and filtered out invalid salary values and suspect hourly conversions. I built the features in Spark and evaluated each model on the same held-out set of 169 job postings."
+  },
+  {
+    "objectID": "module-5.html#model-results",
+    "href": "module-5.html#model-results",
+    "title": "Predicting Salaries from Job Postings with Spark",
+    "section": "Model results",
+    "text": "Model results\n\n\n\nModel\nTest RMSE\nTest MAE\n\n\n\n\nGeneralized linear regression\n$61,683\n$47,168\n\n\nPolynomial regression\n$62,145\n$47,770\n\n\nRandom forest regression\n$55,648\n$44,024\n\n\n\nRandom forest had the lowest test error. Its RMSE was about 9.8% lower than the generalized linear model, and its test R² was 0.527."
+  },
+  {
+    "objectID": "module-5.html#what-the-results-mean",
+    "href": "module-5.html#what-the-results-mean",
+    "title": "Predicting Salaries from Job Postings with Spark",
+    "section": "What the results mean",
+    "text": "What the results mean\nThe random forest captured some of the variation in posted salaries, but its average absolute error was still about $44,000. The test set covered a filtered subset of job postings, so the results may differ for other roles or for postings that do not disclose pay."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
   }
 ]
